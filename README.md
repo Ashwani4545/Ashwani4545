@@ -33,7 +33,7 @@ I'm looking for opportunities where I can contribute to **AI/ML, data science, o
 | | |
 |---|---|
 | 🎓 **Education** | MCA — Data Science, Lovely Professional University |
-| 📚 **Academic performance** | CGPA details: MCA 8.00/10; overall/current academic CGPA 8.22/10 |
+| 📚 **Academic performance** | CGPA details: MCA 8.22/10; overall/current academic CGPA 8.22/10 |
 | 🏆 **Achievements** | 5th place — Inter-University IoT Hackathon; Best Project Award — School of Computer Applications (Data Science) |
 | 💼 **Status** | Open to AI/ML Engineer, Data Science, and Software Developer opportunities |
 | 🤝 **Collaboration** | Applied AI/ML, data science, software projects, and open source |
