@@ -1,308 +1,100 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0A0A23&height=220&section=header&text=Ashwani%20Pandey&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Data%20Science%20%7C%20Software%20Developer&descAlignY=58&descSize=20&animation=fadeIn&fontFamily=Poppins" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0A0A23&height=190&section=header&text=Ashwani%20Pandey&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%7C%20Data%20Science%20%7C%20Python&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://www.linkedin.com/in/ashwanipandey1/">
-<img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=650&lines=Building+Practical+AI%2FML+Solutions;Python+%7C+Machine+Learning+%7C+Data+Science;AI+Applications+%7C+Software+Development;Open+to+AI%2FML+%26+Software+Roles" alt="Typing SVG" />
-</a>
+### MCA Data Science Student | Aspiring AI/ML Engineer
 
-<br>
+I build practical machine learning and AI applications, with a focus on turning data into useful, explainable, and deployable solutions. My work spans tabular machine learning, NLP, computer vision, and AI-powered applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwanipandey1/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-beige-theta-17.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashwanipandey4545@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-beige-theta-17.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashwanipandey4545/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ashwanipandey451)
-
-<img src="https://komarev.com/ghpvc/?username=Ashwani4545&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 📝 Summary
-
-I'm pursuing an **MCA in Data Science** at Lovely Professional University, with interests in **AI/ML engineering, data science, and software development**. I enjoy turning data and practical problems into working applications—from data preprocessing and feature engineering to model evaluation, APIs, dashboards, and user-facing interfaces.
-
-My project work spans machine learning for e-commerce delivery prediction, a SaaS AI risk platform, medical-image analysis, regional-news sentiment analysis, and IoT-based energy optimization. I focus on building solutions that are understandable, useful, and demonstrable—not just notebooks.
-
-I'm looking for opportunities where I can contribute to **AI/ML, data science, or software engineering** while continuing to strengthen my engineering and deployment skills.
-
-<div align="center">
-
-| | |
-|---|---|
-| 🎓 **Education** | MCA — Data Science, Lovely Professional University |
-| 📚 **Academic performance** | CGPA details: MCA 8.22/10; overall/current academic CGPA 8.22/10 |
-| 🏆 **Achievements** | 5th place — Inter-University IoT Hackathon; Best Project Award — School of Computer Applications (Data Science) |
-| 💼 **Status** | Open to AI/ML Engineer, Data Science, and Software Developer opportunities |
-| 🤝 **Collaboration** | Applied AI/ML, data science, software projects, and open source |
-| 🌱 **Currently learning** | Transformers, RAG architectures, MLOps, and practical model deployment |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🏆 Achievements
-
-- **5th Place — Inter-University IoT Hackathon**
-- **Best Project Award — School of Computer Applications, Data Science**
-
-These achievements reflect hands-on project work and collaboration. Add official event or award links here if you have them.
-
-## 🧩 Core Competencies
-
-<details open>
-<summary><b>🤖 Machine Learning</b></summary>
-<br>
-
-- Supervised learning: classification and regression across tabular, image, and time-series data
-- Feature engineering, feature selection, and dimensionality reduction
-- Model evaluation: cross-validation, precision/recall trade-offs, ROC-AUC, calibration
-- Explainable AI with SHAP for stakeholder-facing model transparency
-- Imbalanced-class handling (SMOTE and related resampling techniques) for fraud/anomaly detection
-- Time-series forecasting for demand, traffic, and consumption prediction
-
-</details>
-
-<details>
-<summary><b>⚙️ MLOps & Production Engineering</b></summary>
-<br>
-
-- Experiment tracking and model versioning with **MLflow**
-- Dataset and model versioning with **DVC**
-- Containerization of ML services with **Docker**
-- CI/CD pipelines using **GitHub Actions**
-- Model serving through **FastAPI**, with input validation and structured responses
-- Model monitoring and data-drift detection to catch silent model decay
-- Model registries and reproducible deployment workflows
-
-</details>
-
-<details>
-<summary><b>🧠 Generative AI</b></summary>
-<br>
-
-- Retrieval-Augmented Generation (RAG) pipeline design
-- LLM application development with **LangChain**
-- Embedding generation and vector database integration for semantic search
-- Workflow automation combining LLMs with traditional software (n8n, custom orchestration)
-- Applications built on Gemini and other LLM APIs
-
-</details>
-
-<details>
-<summary><b>📊 Data Science & Analytics</b></summary>
-<br>
-
-- Exploratory data analysis and statistical hypothesis testing
-- Data cleaning, wrangling, and preprocessing at scale
-- Business intelligence dashboarding (Power BI, Tableau)
-- Communicating quantitative findings to non-technical stakeholders
-
-</details>
-
-<details>
-<summary><b>🌐 IoT & Edge Systems</b></summary>
-<br>
-
-- Sensor-to-cloud pipelines using ESP32, Arduino, and Raspberry Pi
-- MQTT-based telemetry and MicroPython firmware
-- Combining edge sensor data with ML inference for real-time decisioning
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🛠️ Technical Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Machine Learning & Deep Learning**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0066CC?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=for-the-badge)
-
-**MLOps & Infrastructure**
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Generative AI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-**Backend & Applications**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**BI & Visualization**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-
-**IoT & Embedded**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-
-**Cloud & DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🚀 Featured Projects
-
-### 🏗️ [SaaS AI Risk Platform](https://github.com/Ashwani4545/saas-ai-risk-platform)
-A multi-tenant machine learning platform designed for production risk-prediction workloads, not just a single model demo.
-
-- **Architecture**: Multi-tenant design so multiple client organizations can run isolated risk models on shared infrastructure
-- **Feature Store**: Centralized, reusable feature definitions to eliminate training/serving skew
-- **Vector Similarity Search**: Enables similarity-based risk lookups and nearest-neighbor comparisons
-- **A/B Testing**: Built-in experimentation framework to compare model versions under live traffic
-- **Monitoring**: Comprehensive tracking of model performance and data drift over time
-
-`Python` `MLOps` `Vector Search` `A/B Testing` `Multi-tenancy`
-
----
-
-### 🧠 [mediAssist.AI](https://github.com/Ashwani4545/mediAssist.AI)
-A deep-learning system for automatic detection and segmentation of hypodense regions — such as stroke and edema — in brain NCCT (non-contrast CT) scans.
-
-- Convolutional neural network architectures applied to medical image segmentation
-- Focused on a clinically meaningful task where interpretability and precision both matter
-- Built as a full image-processing and inference pipeline, not an isolated model
-
-`Computer Vision` `CNNs` `Image Segmentation` `Medical Imaging` `Deep Learning`
-
----
-
-### ⚡ [Energy Consumption Optimization](https://github.com/Ashwani4545/Energy-Consumption-Optimization-using-IoT-Machine-Learning)
-An IoT + ML system that monitors real-world energy consumption via ESP32 sensors and applies machine learning to identify optimization opportunities.
-
-- ESP32-based sensor network streaming telemetry over MQTT
-- Pandas/NumPy/Scikit-learn pipeline processing sensor data into consumption models
-- Power BI dashboarding for operational visibility into usage patterns
-
-`ESP32` `MQTT` `Python` `Scikit-learn` `Power BI` `IoT`
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🏛️ Engineering Approach
-
-Every project follows the same underlying discipline, regardless of domain:
-
-```
-Raw Data
-   │
-   ▼
-Data Engineering  ──►  cleaning, validation, pipeline design
-   │
-   ▼
-Feature Engineering  ──►  domain-informed, leakage-checked
-   │
-   ▼
-Model Development  ──►  baseline → iteration → explainability
-   │
-   ▼
-Experiment Tracking  ──►  MLflow runs, versioned datasets (DVC)
-   │
-   ▼
-Model Registry  ──►  reproducible, versioned artifacts
-   │
-   ▼
-API / Application Layer  ──►  FastAPI / Streamlit, containerized
-   │
-   ▼
-Dashboard  ──►  Power BI / Tableau for stakeholder visibility
-   │
-   ▼
-Monitoring  ──►  drift detection, performance tracking, feedback loop
-```
-
-The goal is always to move from **"training a model"** to **engineering a complete, monitored system** — one that keeps working, and keeps being trusted, after the initial deployment.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ashwani4545&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Streak Stats](https://streak-stats.demolab.com/?user=Ashwani4545&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashwani4545&layout=compact&theme=tokyonight&hide_border=true)
-![Trophies](https://github-profile-trophy.vercel.app/?username=Ashwani4545&theme=tokyonight&no-frame=true&margin-w=6&column=7)
-
-<!--
-  Optional: live contribution snake animation.
-  Add a workflow (Platane/snk) to your repo, then this line renders it here.
-  ![Snake animation](https://raw.githubusercontent.com/Ashwani4545/Ashwani4545/output/github-contribution-grid-snake.svg)
--->
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🔬 Currently Exploring
-
-| Area | Focus |
-|---|---|
-| Deep Learning | Transfer learning, CNN architectures, RNN/LSTM/GRU, attention mechanisms, Transformers |
-| Generative AI | RAG architecture design, vector database tuning, LLM application patterns |
-| MLOps | Feature stores, streaming ML systems, advanced model monitoring |
-| Cloud & Edge | Cloud-native ML deployment, Edge AI for IoT + ML convergence |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:0A0A23&height=3&section=header" width="100%"/>
-
-## 🤝 Open To
-
-- AI/ML Engineer and Machine Learning Intern roles
-- Data Science and Data Analyst opportunities
-- Software Developer / Python Developer roles
-- Applied AI, Generative AI, and RAG-based projects
-- IoT + AI integration and open-source collaborations
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=22&duration=2500&pause=700&color=0A66C2&center=true&vCenter=true&width=650&lines=Build+%E2%86%92+Measure+%E2%86%92+Explain+%E2%86%92+Deploy+%E2%86%92+Monitor+%E2%86%92+Improve;Let's+build+something+that+actually+gets+used." alt="Typing SVG" />
-
-<br><br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwanipandey1/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashwanipandey4545@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-beige-theta-17.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ashwanipandey4545/)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0A0A23&height=120&section=footer" width="100%"/>
+---
+
+## About
+
+- 🎓 Pursuing **MCA in Data Science** at **Lovely Professional University**.
+- 📊 MCA CGPA: **8.22/10**.
+- 🧠 Interested in applied machine learning, model evaluation, explainable AI, and AI application development.
+- 🏆 **6th position** — LPU Inter-School IoT Hackathon; **Best Project Award** — School of Computer Applications, Data Science.
+- 🤝 Open to **AI/ML Engineer internships**, applied AI projects, and collaborative software development.
+
+## Featured Projects
+
+### 1. [AI-Based Loan Default Prediction](https://github.com/Ashwani4545/AI-Based-Loan-Default-Prediction)
+Machine learning project focused on predicting loan default risk from borrower and loan-related features.
+
+- Built around a tabular ML workflow, including data preparation, model training, and evaluation.
+- Explores explainability and risk-focused analysis to make model outputs easier to interpret.
+- **Focus:** Python, machine learning, classification, model evaluation, explainable AI.
+
+### 2. [E-Commerce Product Delivery Prediction](https://github.com/Ashwani4545/E-commerce-product-delivery-prediction)
+An end-to-end project that predicts whether an e-commerce order is likely to be delayed.
+
+- Compares Logistic Regression, Decision Tree, Random Forest, and XGBoost approaches.
+- Includes feature engineering, a FastAPI prediction service, and a Streamlit interface.
+- Repository includes tests and Docker-related setup for running the application.
+- **Focus:** Python, Pandas, Scikit-learn, XGBoost, FastAPI, Streamlit, Docker.
+
+### 3. [SkillSync](https://github.com/Ashwani4545/SkillSync)
+An AI-powered resume analysis and career-support application.
+
+- Combines a web application with a Python backend and resume-analysis components.
+- Includes an AI analysis workflow and backend tests.
+- **Focus:** Python, FastAPI, TypeScript, Next.js, applied AI, API development.
+
+### 4. [NeuroDetect.AI](https://github.com/Ashwani4545/neuroDetect.AI)
+A computer-vision project exploring brain CT image analysis, including image processing and segmentation workflows.
+
+- Focuses on medical-image preprocessing and analysis of hypodense regions in non-contrast CT scans.
+- The current image-processing pipeline is a work in progress; deep-learning performance should be treated as experimental until validated with a properly trained model and suitable evaluation data.
+- **Focus:** Python, computer vision, image processing, medical imaging.
+
+## Technical Skills
+
+**Programming & Data:** Python, SQL, Pandas, NumPy
+
+**Machine Learning:** Scikit-learn, XGBoost, classification, regression, clustering, feature engineering, model evaluation
+
+**Explainable AI:** SHAP, model interpretation
+
+**Deep Learning & Computer Vision:** CNN fundamentals, image preprocessing, OpenCV, image analysis
+
+**AI Applications:** LLM API integration, NLP fundamentals, retrieval-augmented generation concepts
+
+**Backend & Deployment:** FastAPI, Flask, Streamlit, REST APIs, Docker
+
+**MLOps & Tools:** MLflow, DVC, Git, GitHub, GitHub Actions
+
+**Visualization:** Matplotlib, Seaborn, Power BI, Tableau
+
+## How I Approach ML Projects
+
+1. Understand the problem and define the target clearly.
+2. Inspect and validate the data; check for leakage and data-quality issues.
+3. Build a simple baseline before trying more complex models.
+4. Evaluate with metrics that match the problem, not accuracy alone.
+5. Interpret model behaviour and communicate limitations.
+6. Package useful models behind an API or application where appropriate.
+
+## Currently Learning
+
+- Improving model deployment, testing, and reproducibility.
+- Deepening practical knowledge of deep learning and computer vision.
+- Exploring LLM applications and RAG system design.
+
+## Let's Connect
+
+I'm interested in opportunities and collaborations involving applied machine learning, AI-powered products, and Python-based software development.
+
+[LinkedIn](https://www.linkedin.com/in/ashwanipandey1/) · [Portfolio](https://portfolio-beige-theta-17.vercel.app/) · [Email](mailto:ashwanipandey4545@gmail.com)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0A0A23&height=100&section=footer" width="100%"/>
+
+</div>
